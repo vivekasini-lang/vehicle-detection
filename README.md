@@ -8,3 +8,9 @@ This project uses OpenCV Haar Cascade Classifier to detect vehicles from a live 
 *OpenCV
 *Haar Cascade Classifier
 *Imutils
+# Run the program
+* Download Haar casscade (cars.xml)
+* Import opencv,imutils
+* Run the code
+# Author
+Vivekasini Parthiban
